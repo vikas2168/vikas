@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K Vikas | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="#about">KV<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="about">
+      <div class="hero-content">
+        <p class="eyebrow">Welcome to my portfolio</p>
+        <span class="branch-badge" id="branchBadge"></span>
+        <h1>Hi, I'm <span class="accent-text" id="heroName"></span>.</h1>
+        <p class="hero-bio" id="heroBio"></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore Projects ↗</a>
+          <a class="button button-secondary" href="#hobbies">My Interests</a>
+        </div>
+      </div>
+      <div class="hero-decoration">
+        <div class="hero-monogram">KV<span>.</span></div>
+        <div class="floating-tag">Always learning ↗</div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="section-kicker">WHAT I BRING</p>
+        <h2>Skills & Tools</h2>
+        <p>Things I'm learning and developing.</p>
+      </div>
+      <div class="skills-grid" id="skillsList"></div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="section-kicker">MY WORK</p>
+        <h2>Featured Projects</h2>
+        <p>Small steps, practical ideas, and learning.</p>
+      </div>
+      <div class="projects-grid" id="projectsList"></div>
+    </section>
+
+    <section class="section container" id="hobbies">
+      <div class="section-heading">
+        <p class="section-kicker">OUTSIDE THE SCREEN</p>
+        <h2>Hobbies & Interests</h2>
+        <p>Things that keep me curious and creative.</p>
+      </div>
+
+      <div class="hobbies-grid" id="hobbiesList"></div>
+
+      <form class="add-hobby-form" id="addHobbyForm">
+        <label for="hobbyInput">Add an interest</label>
+        <div class="input-row">
+          <input id="hobbyInput" type="text" placeholder="e.g. 🎸 Guitar">
+          <button class="button button-primary" type="submit">+ Add Hobby</button>
+        </div>
+        <p id="hobbyMessage" class="form-hint">Type a hobby and add it!</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Designed & built by <strong id="footerName"></strong></p>
+      <div class="social-links">
+        <a id="githubLink" href="#" target="_blank">GitHub ↗</a>
+        <a id="linkedinLink" href="#" target="_blank">LinkedIn ↗</a>
+      </div>
+      <p class="copyright">© <span id="currentYear"></span> All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
